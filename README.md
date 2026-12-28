@@ -294,6 +294,7 @@
 - [The Star Wars API](https://swapi.dev/)
 - [They Said So Quotes API](http://quotes.rest/)
 - [Public API List](https://github.com/public-apis/public-apis)
+- [Health Vietnam API & Remote MCP](https://github.com/healthvietnam/healthvietnam.com) - Free zero-auth OpenAPI 3.1 REST API (CORS `*`), Streamable HTTP MCP server (`https://healthvietnam.com/mcp`), 5 `SKILL.md` clinical/nutrition skills, 16 browser-private clinical calculators, and 15-language health directory
 
 ## Developer Tools
 
